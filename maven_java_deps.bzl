@@ -3,19 +3,16 @@ load("@bazel_tools//tools/build_defs/repo:jvm.bzl", "jvm_maven_import_external")
 def __setup_bzlmodrio_photonlib_java_dependencies(mctx):
     jvm_maven_import_external(
         name = "org_photonvision_photonlib_java",
-        artifact = "org.photonvision:photonlib-java:v2026.3.4",
-        artifact_sha256 = "0555f4b34497001977687f98123f20fabca7c998a3fe2549e5e0297bb598e138",
-        server_urls = ["https://maven.photonvision.org/repository/internal"],
+        artifact = "org.photonvision:photonlib-java:dev-v2027.0.0-alpha-2-90-g36248706",
+        artifact_sha256 = "d19da21f5996a5b14eec654b85ecbdcc240c1b341f8eae786068699df1151fdf",
+        server_urls = ["https://maven.photonvision.org/repository/snapshots"],
     )
     jvm_maven_import_external(
         name = "org_photonvision_photontargeting_java",
-        artifact = "org.photonvision:photontargeting-java:v2026.3.4",
-        artifact_sha256 = "449d6e5c076b4c4ceda856ce1c015c6962896d75f746d065001d079a079db920",
-        server_urls = ["https://maven.photonvision.org/repository/internal"],
+        artifact = "org.photonvision:photontargeting-java:dev-v2027.0.0-alpha-2-90-g36248706",
+        artifact_sha256 = "ddf5be541ed425ae4a037de7b8ac3b40fe97bf96a78c5576f1e49e423de00c87",
+        server_urls = ["https://maven.photonvision.org/repository/snapshots"],
     )
-
-def setup_legacy_bzlmodrio_photonlib_java_dependencies():
-    __setup_bzlmodrio_photonlib_java_dependencies(None)
 
 setup_bzlmodrio_photonlib_java_dependencies = module_extension(
     __setup_bzlmodrio_photonlib_java_dependencies,

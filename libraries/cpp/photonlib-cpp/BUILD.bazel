@@ -14,6 +14,7 @@ cc_library(
         "@bzlmodrio-allwpilib//libraries/cpp/apriltag:shared",
         "@bzlmodrio-allwpilib//libraries/cpp/cameraserver:shared",
         "@bzlmodrio-allwpilib//libraries/cpp/cscore:shared",
+        "@bzlmodrio-allwpilib//libraries/cpp/fields:shared",
         "@bzlmodrio-allwpilib//libraries/cpp/wpilibc:shared",
         "@bzlmodrio-photonlib//private/cpp/photonlib-cpp:shared",
         "@bzlmodrio-photonlib//private/cpp/photontargeting-cpp:shared",
@@ -26,6 +27,7 @@ cc_library(
     deps = select({
         "//conditions:default": [
             "//private/cpp/photontargeting-cpp:shared",
+            "@bzlmodrio-allwpilib//libraries/cpp/fields:shared",
         ],
     }),
 )
