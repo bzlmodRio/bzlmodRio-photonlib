@@ -5870,7 +5870,7 @@
     },
     "@@bzlmodrio-photonlib+//:maven_cpp_deps.bzl%deps": {
       "general": {
-        "bzlTransitiveDigest": "fcs7Zav3KkwXbgpBD+NBmm+Fg4/gWw4T2RgSHBBF0sg=",
+        "bzlTransitiveDigest": "g96IFXV2TMxsixkOsjaq51cTr6hp4DIigIm6En4WBxc=",
         "usagesDigest": "cs7ruoqXKdOFvPp1rR5nQV0zcHelj0yOzy8Rq9lUedk=",
         "recordedFileInputs": {},
         "recordedDirentsInputs": {},
@@ -5920,6 +5920,7 @@
                 "install_name_tool -change libcameraserver.dylib @rpath/libcameraserver.dylib osx/universal/shared/libphotonlib.dylib",
                 "install_name_tool -change libcscore.dylib @rpath/libcscore.dylib osx/universal/shared/libphotonlib.dylib",
                 "install_name_tool -change libdatalog.dylib @rpath/libdatalog.dylib osx/universal/shared/libphotonlib.dylib",
+                "install_name_tool -change libdrivers.dylib @rpath/libdrivers.dylib osx/universal/shared/libphotonlib.dylib",
                 "install_name_tool -change libfields.dylib @rpath/libfields.dylib osx/universal/shared/libphotonlib.dylib",
                 "install_name_tool -change libntcore.dylib @rpath/libntcore.dylib osx/universal/shared/libphotonlib.dylib",
                 "install_name_tool -change libphotontargeting.dylib @rpath/libphotontargeting.dylib osx/universal/shared/libphotonlib.dylib",

@@ -63,6 +63,7 @@ def __setup_bzlmodrio_photonlib_cpp_dependencies(mctx):
             "install_name_tool -change libcameraserver.dylib @rpath/libcameraserver.dylib osx/universal/shared/libphotonlib.dylib",
             "install_name_tool -change libcscore.dylib @rpath/libcscore.dylib osx/universal/shared/libphotonlib.dylib",
             "install_name_tool -change libdatalog.dylib @rpath/libdatalog.dylib osx/universal/shared/libphotonlib.dylib",
+            "install_name_tool -change libdrivers.dylib @rpath/libdrivers.dylib osx/universal/shared/libphotonlib.dylib",
             "install_name_tool -change libfields.dylib @rpath/libfields.dylib osx/universal/shared/libphotonlib.dylib",
             "install_name_tool -change libntcore.dylib @rpath/libntcore.dylib osx/universal/shared/libphotonlib.dylib",
             "install_name_tool -change libphotontargeting.dylib @rpath/libphotontargeting.dylib osx/universal/shared/libphotonlib.dylib",

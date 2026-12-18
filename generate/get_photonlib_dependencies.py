@@ -41,6 +41,7 @@ def get_photonlib_dependencies(
                     allwpilib_dependency.container.get_cc_dependency("apriltag-cpp"),
                     allwpilib_dependency.container.get_cc_dependency("cscore-cpp"),
                     allwpilib_dependency.container.get_cc_dependency("fields-cpp"),
+                    allwpilib_dependency.container.get_cc_dependency("drivers-cpp"),
                 ],
             ),
             "photontargeting-cpp": dict(
@@ -89,6 +90,7 @@ def get_photonlib_dependencies(
             "cscore-cpp",
             "cameraserver-cpp",
             "fields-cpp",
+            "drivers-cpp",
         ],
         platform_deps={},
         jni_deps={
