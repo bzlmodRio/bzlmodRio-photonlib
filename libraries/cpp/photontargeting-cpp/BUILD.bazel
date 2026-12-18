@@ -13,6 +13,7 @@ cc_library(
     deps = [
         "@bzlmodrio-allwpilib//libraries/cpp/apriltag:shared",
         "@bzlmodrio-allwpilib//libraries/cpp/cscore:shared",
+        "@bzlmodrio-allwpilib//libraries/cpp/fields:shared",
         "@bzlmodrio-allwpilib//libraries/cpp/wpilibc:shared",
         "@bzlmodrio-photonlib//private/cpp/photontargeting-cpp:shared",
     ],

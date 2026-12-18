@@ -9,9 +9,8 @@ def get_photonlib_dependencies(
     use_local_allwpilib=False,
     use_local_opencv=False,
     use_local_ni=True,
-    allwpilib_version_override="2026.1.1",
-    opencv_version_override="2025.4.10.0-3.bcr3",
-    ni_version_override="2026.1.0",
+    allwpilib_version_override="2027.0.0-alpha-8",
+    opencv_version_override="2027.4.13.0-3",
 ):
     SCRIPT_DIR = os.path.dirname(os.path.realpath(__file__))
 
@@ -20,7 +19,6 @@ def get_photonlib_dependencies(
             use_local_opencv=use_local_opencv,
             use_local_ni=use_local_ni,
             opencv_version_override=opencv_version_override,
-            ni_version_override=ni_version_override,
         ),
         use_local_version=use_local_allwpilib,
         local_rel_folder="../../libraries/bzlmodRio-allwpilib",
@@ -33,6 +31,7 @@ def get_photonlib_dependencies(
         os.path.join(SCRIPT_DIR, f"vendor_dep.json"),
         fail_on_hash_miss=False,
         has_static_libraries=False,
+        maven_dependency_ignore_list=["fields-cpp"],
         install_name_lookup={
             "photonlib-cpp": dict(
                 artifact_install_name="photonlib",
@@ -41,6 +40,8 @@ def get_photonlib_dependencies(
                     allwpilib_dependency.container.get_cc_dependency("wpilibc-cpp"),
                     allwpilib_dependency.container.get_cc_dependency("apriltag-cpp"),
                     allwpilib_dependency.container.get_cc_dependency("cscore-cpp"),
+                    allwpilib_dependency.container.get_cc_dependency("fields-cpp"),
+                    allwpilib_dependency.container.get_cc_dependency("drivers-cpp"),
                 ],
             ),
             "photontargeting-cpp": dict(
@@ -49,6 +50,7 @@ def get_photonlib_dependencies(
                     allwpilib_dependency.container.get_cc_dependency("wpilibc-cpp"),
                     allwpilib_dependency.container.get_cc_dependency("apriltag-cpp"),
                     allwpilib_dependency.container.get_cc_dependency("cscore-cpp"),
+                    allwpilib_dependency.container.get_cc_dependency("fields-cpp"),
                     allwpilib_dependency.container.get_cc_dependency(
                         "cameraserver-cpp"
                     ),
@@ -58,6 +60,11 @@ def get_photonlib_dependencies(
     )
     group.add_module_dependency(allwpilib_dependency)
 
+    # Nightly builds are versioned "dev-v...". The maven artifacts keep that
+    # name, but the module version (and its release tag) drops the prefix.
+    group.version = group.version.removeprefix("dev-")
+    group.sanitized_version = group.sanitized_version.removeprefix("dev-")
+
     group.add_cc_meta_dependency(
         "photontargeting-cpp",
         deps=[
@@ -65,6 +72,7 @@ def get_photonlib_dependencies(
             "wpilibc-cpp",
             "apriltag-cpp",
             "cscore-cpp",
+            "fields-cpp",
         ],
         platform_deps={},
         jni_deps={
@@ -81,6 +89,8 @@ def get_photonlib_dependencies(
             "wpilibc-cpp",
             "cscore-cpp",
             "cameraserver-cpp",
+            "fields-cpp",
+            "drivers-cpp",
         ],
         platform_deps={},
         jni_deps={

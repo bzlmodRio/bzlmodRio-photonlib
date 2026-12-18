@@ -4,28 +4,28 @@ local_path_override(
     path = "..",
 )
 
-bazel_dep(name = "googletest", version = "1.14.0.bcr.1")
-bazel_dep(name = "rules_cc", version = "0.1.5")
-bazel_dep(name = "rules_java", version = "8.14.0")
+bazel_dep(name = "googletest", version = "1.17.0")
+bazel_dep(name = "rules_cc", version = "0.2.13")
+bazel_dep(name = "rules_java", version = "8.16.1")
 bazel_dep(name = "rules_python", version = "1.7.0")
-bazel_dep(name = "rules_jvm_external", version = "6.3")
+bazel_dep(name = "rules_jvm_external", version = "6.8")
 bazel_dep(name = "rules_bazelrio", version = "0.0.14")
-bazel_dep(name = "rules_bzlmodrio_toolchains", version = "2025-1.bcr5")
-bazel_dep(name = "bzlmodrio-allwpilib", version = "2026.1.1")
-bazel_dep(name = "bzlmodrio-opencv", version = "2025.4.10.0-3.bcr3")
-bazel_dep(name = "bzlmodrio-ni", version = "2026.1.0")
+bazel_dep(name = "wpilib_toolchains", version = "2027-1.bcr1")
+bazel_dep(name = "bzlmodrio-allwpilib", version = "2027.0.0-alpha-8")
+bazel_dep(name = "bzlmodrio-opencv", version = "2027.4.13.0-3.bcr1")
+archive_override(
+    module_name = "bzlmodrio-opencv",
+    integrity = "sha256-WPeLraGmt9Fv8tYXvyzxDAGTZ1BW5qb6g95bXIk6otw=",
+    patch_strip = 1,
+    patches = ["//:opencv.patch"],
+    urls = ["https://github.com/wpilibsuite/bzlmodRio-opencv/releases/download/2027.4.13.0-3.bcr1/bzlmodRio-opencv-2027.4.13.0-3.bcr1.tar.gz"],
+)
+
 bazel_dep(name = "rules_pmd", version = "7.2.0.bcr1")
 bazel_dep(name = "rules_checkstyle", version = "10.12.2.bcr1")
 bazel_dep(name = "rules_wpiformat", version = "2026.57")
 bazel_dep(name = "rules_wpi_styleguide", version = "2025.06.22")
 bazel_dep(name = "rules_spotless", version = "2.40.0.bcr1")
-bazel_dep(name = "rules_bzlmodrio_jdk", version = "17.0.12-7.bcr1")
-archive_override(
-    module_name = "rules_bzlmodrio_jdk",
-    integrity = "sha256-OrJI8gl3PiEw3J54p/jtNydjMY2xRlpI1yfKfPKnIYQ=",
-    strip_prefix = "rules_bzlmodrio_jdk-23a1c1fd1a9e1d1521164c854be10e3eb35e84cd",
-    urls = ["https://github.com/wpilibsuite/rules_bzlmodRio_jdk/archive/23a1c1fd1a9e1d1521164c854be10e3eb35e84cd.tar.gz"],
-)
 
 maven = use_extension("@rules_jvm_external//:extensions.bzl", "maven")
 maven.install(
@@ -41,6 +41,7 @@ maven.install(
     ],
     repositories = [
         "https://repo1.maven.org/maven2",
+        "https://frcmaven.wpi.edu/artifactory/release/",
     ],
 )
 use_repo(
