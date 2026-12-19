@@ -30,8 +30,9 @@
     "https://raw.githubusercontent.com/pjreiniger/bazel-central-registry/bzlmodrio/modules/bazel_features/1.28.0/MODULE.bazel": "4b4200e6cbf8fa335b2c3f43e1d6ef3e240319c33d43d60cc0fbd4b87ece299d",
     "https://raw.githubusercontent.com/pjreiniger/bazel-central-registry/bzlmodrio/modules/bazel_features/1.3.0/MODULE.bazel": "cdcafe83ec318cda34e02948e81d790aab8df7a929cec6f6969f13a489ccecd9",
     "https://raw.githubusercontent.com/pjreiniger/bazel-central-registry/bzlmodrio/modules/bazel_features/1.30.0/MODULE.bazel": "a14b62d05969a293b80257e72e597c2da7f717e1e69fa8b339703ed6731bec87",
-    "https://raw.githubusercontent.com/pjreiniger/bazel-central-registry/bzlmodrio/modules/bazel_features/1.30.0/source.json": "b07e17f067fe4f69f90b03b36ef1e08fe0d1f3cac254c1241a1818773e3423bc",
     "https://raw.githubusercontent.com/pjreiniger/bazel-central-registry/bzlmodrio/modules/bazel_features/1.4.1/MODULE.bazel": "e45b6bb2350aff3e442ae1111c555e27eac1d915e77775f6fdc4b351b758b5d7",
+    "https://raw.githubusercontent.com/pjreiniger/bazel-central-registry/bzlmodrio/modules/bazel_features/1.45.0/MODULE.bazel": "7daec6d87ab0703417486d4cb948af0b06f55d4d7c08cbb5978c80e79b538edf",
+    "https://raw.githubusercontent.com/pjreiniger/bazel-central-registry/bzlmodrio/modules/bazel_features/1.45.0/source.json": "635e4536e09ff125b8972e0fa239c135fde5f18701f7d5115680560651dfb41d",
     "https://raw.githubusercontent.com/pjreiniger/bazel-central-registry/bzlmodrio/modules/bazel_features/1.9.1/MODULE.bazel": "8f679097876a9b609ad1f60249c49d68bfab783dd9be012faf9d82547b14815a",
     "https://raw.githubusercontent.com/pjreiniger/bazel-central-registry/bzlmodrio/modules/bazel_skylib/1.0.3/MODULE.bazel": "bcb0fd896384802d1ad283b4e4eb4d718eebd8cb820b0a2c3a347fb971afd9d8",
     "https://raw.githubusercontent.com/pjreiniger/bazel-central-registry/bzlmodrio/modules/bazel_skylib/1.1.1/MODULE.bazel": "1add3e7d93ff2e6998f9e118022c84d163917d912f5afafb3058e3d2f1545b5e",
@@ -47,14 +48,14 @@
     "https://raw.githubusercontent.com/pjreiniger/bazel-central-registry/bzlmodrio/modules/bazel_skylib/1.8.1/MODULE.bazel": "88ade7293becda963e0e3ea33e7d54d3425127e0a326e0d17da085a5f1f03ff6",
     "https://raw.githubusercontent.com/pjreiniger/bazel-central-registry/bzlmodrio/modules/bazel_skylib/1.8.1/source.json": "7ebaefba0b03efe59cac88ed5bbc67bcf59a3eff33af937345ede2a38b2d368a",
     "https://raw.githubusercontent.com/pjreiniger/bazel-central-registry/bzlmodrio/modules/buildifier_prebuilt/8.5.1.2/MODULE.bazel": "9a6e0a2e87d1e3da679e157da5192ea351d5739ca1ff51831c2b736d5b6034de",
-    "https://raw.githubusercontent.com/pjreiniger/bazel-central-registry/bzlmodrio/modules/buildifier_prebuilt/8.5.1.2/source.json": "33e11b3bf11e39cb762480a7e6ea1d24d044636135cdd8b8e74b07ebcd3b8d8b",
+    "https://raw.githubusercontent.com/pjreiniger/bazel-central-registry/bzlmodrio/modules/buildifier_prebuilt/8.5.1.3/MODULE.bazel": "033a5e73ebb940aee2cadba01b8c3d6682ea228ad64647f4c2a45f55bfe04435",
+    "https://raw.githubusercontent.com/pjreiniger/bazel-central-registry/bzlmodrio/modules/buildifier_prebuilt/8.5.1.3/source.json": "86ae47fcfc649ec06a5523b8ef4362b2aaabc108aae8c1de77e639550d702523",
     "https://raw.githubusercontent.com/pjreiniger/bazel-central-registry/bzlmodrio/modules/buildozer/7.1.2/MODULE.bazel": "2e8dd40ede9c454042645fd8d8d0cd1527966aa5c919de86661e62953cd73d84",
     "https://raw.githubusercontent.com/pjreiniger/bazel-central-registry/bzlmodrio/modules/buildozer/7.1.2/source.json": "c9028a501d2db85793a6996205c8de120944f50a0d570438fcae0457a5f9d1f8",
-    "https://raw.githubusercontent.com/pjreiniger/bazel-central-registry/bzlmodrio/modules/bzlmodrio-allwpilib/2027.0.0-alpha-8/MODULE.bazel": "df4d1fc33dccf7aeb4e4d1e6ad093187326a583e491a9d6bee374f8213ceb079",
-    "https://raw.githubusercontent.com/pjreiniger/bazel-central-registry/bzlmodrio/modules/bzlmodrio-allwpilib/2027.0.0-alpha-8/source.json": "393df441b9aeb84c75085465fb1e8bdc389f33105f54dfa01bbeb44f786ae2d3",
-    "https://raw.githubusercontent.com/pjreiniger/bazel-central-registry/bzlmodrio/modules/bzlmodrio-opencv/2027.4.13.0-3.bcr1/MODULE.bazel": "cd7743197d4a1c4d6fdf298f516d69e5419b9dd9b66d274ad758d470c7ca2f94",
-    "https://raw.githubusercontent.com/pjreiniger/bazel-central-registry/bzlmodrio/modules/bzlmodrio-opencv/2027.4.13.0-3.bcr1/source.json": "25264279f83a5d14167fed8ebc4c0a98cb8ecc6a36819429a8d8efbc4c22c1fd",
-    "https://raw.githubusercontent.com/pjreiniger/bazel-central-registry/bzlmodrio/modules/bzlmodrio-opencv/2027.4.13.0-3/MODULE.bazel": "b94a5ee312513dbf48b572a339bfcf727dea8ca6151304b929672412f1a01ba3",
+    "https://raw.githubusercontent.com/pjreiniger/bazel-central-registry/bzlmodrio/modules/bzlmodrio-allwpilib/2027.0.0-alpha-8.bcr1/MODULE.bazel": "f0e95fcfba955a5146b807dda12141c39c76445d02174bc34e23121250d3bc1d",
+    "https://raw.githubusercontent.com/pjreiniger/bazel-central-registry/bzlmodrio/modules/bzlmodrio-allwpilib/2027.0.0-alpha-8.bcr1/source.json": "3b0e062300ef80f75b083f3fa386001bcbcfff9d67efe2b429ee59d96efe1804",
+    "https://raw.githubusercontent.com/pjreiniger/bazel-central-registry/bzlmodrio/modules/bzlmodrio-opencv/2027.4.13.0-4/MODULE.bazel": "7809982299aeeaae70d927ffa61cee56d49e7dac1ba9065fd5e21a27a2bb75d9",
+    "https://raw.githubusercontent.com/pjreiniger/bazel-central-registry/bzlmodrio/modules/bzlmodrio-opencv/2027.4.13.0-4/source.json": "56b16d95066d74389e683189965707c408e71db14a836f16496fe954b368569a",
     "https://raw.githubusercontent.com/pjreiniger/bazel-central-registry/bzlmodrio/modules/google_benchmark/1.8.2/MODULE.bazel": "a70cf1bba851000ba93b58ae2f6d76490a9feb74192e57ab8e8ff13c34ec50cb",
     "https://raw.githubusercontent.com/pjreiniger/bazel-central-registry/bzlmodrio/modules/googletest/1.11.0/MODULE.bazel": "3a83f095183f66345ca86aa13c58b59f9f94a2f81999c093d4eeaa2d262d12f4",
     "https://raw.githubusercontent.com/pjreiniger/bazel-central-registry/bzlmodrio/modules/googletest/1.14.0.bcr.1/MODULE.bazel": "22c31a561553727960057361aa33bf20fb2e98584bc4fec007906e27053f80c6",
@@ -99,7 +100,6 @@
     "https://raw.githubusercontent.com/pjreiniger/bazel-central-registry/bzlmodrio/modules/rules_android/0.1.1/source.json": "e6986b41626ee10bdc864937ffb6d6bf275bb5b9c65120e6137d56e6331f089e",
     "https://raw.githubusercontent.com/pjreiniger/bazel-central-registry/bzlmodrio/modules/rules_apple/3.16.0/MODULE.bazel": "0d1caf0b8375942ce98ea944be754a18874041e4e0459401d925577624d3a54a",
     "https://raw.githubusercontent.com/pjreiniger/bazel-central-registry/bzlmodrio/modules/rules_apple/3.16.0/source.json": "d8b5fe461272018cc07cfafce11fe369c7525330804c37eec5a82f84cd475366",
-    "https://raw.githubusercontent.com/pjreiniger/bazel-central-registry/bzlmodrio/modules/rules_bzlmodrio_toolchains/2025-1.bcr7/MODULE.bazel": "f7dfc784f9a1f6a54afab293494609ecb74afc185a33f6d7f89730029831f3c8",
     "https://raw.githubusercontent.com/pjreiniger/bazel-central-registry/bzlmodrio/modules/rules_cc/0.0.1/MODULE.bazel": "cb2aa0747f84c6c3a78dad4e2049c154f08ab9d166b1273835a8174940365647",
     "https://raw.githubusercontent.com/pjreiniger/bazel-central-registry/bzlmodrio/modules/rules_cc/0.0.10/MODULE.bazel": "ec1705118f7eaedd6e118508d3d26deba2a4e76476ada7e0e3965211be012002",
     "https://raw.githubusercontent.com/pjreiniger/bazel-central-registry/bzlmodrio/modules/rules_cc/0.0.13/MODULE.bazel": "0e8529ed7b323dad0775ff924d2ae5af7640b23553dfcd4d34344c7e7a867191",
@@ -198,324 +198,150 @@
   },
   "selectedYankedVersions": {},
   "moduleExtensions": {
-    "//:maven_java_deps.bzl%setup_bzlmodrio_photonlib_java_dependencies": {
+    "@@pybind11_bazel+//:internal_configure.bzl%internal_configure_extension": {
       "general": {
-        "bzlTransitiveDigest": "sMPO035v7tkuebO0/PxjxRGTZFcj4WtRZLDd1xJ8Wcg=",
-        "usagesDigest": "tfNDa0mWmB27fzfweHbMamXnVvbNfsaTVv7U1/ZEtIw=",
-        "recordedFileInputs": {},
+        "bzlTransitiveDigest": "7zBsfo5dyMqKT23rXrvWqJMx0AugwL6NyirkmvzKcqU=",
+        "usagesDigest": "D1r3lfzMuUBFxgG8V6o0bQTLMk3GkaGOaPzw53wrwyw=",
+        "recordedFileInputs": {
+          "@@pybind11_bazel+//MODULE.bazel": "e6f4c20442eaa7c90d7190d8dc539d0ab422f95c65a57cc59562170c58ae3d34"
+        },
         "recordedDirentsInputs": {},
         "envVariables": {},
         "generatedRepoSpecs": {
-          "org_photonvision_photonlib_java": {
-            "repoRuleId": "@@bazel_tools//tools/build_defs/repo:jvm.bzl%jvm_import_external",
+          "pybind11": {
+            "repoRuleId": "@@bazel_tools//tools/build_defs/repo:http.bzl%http_archive",
             "attributes": {
-              "generated_rule_name": "org_photonvision_photonlib_java",
-              "artifact_urls": [
-                "https://maven.photonvision.org/repository/internal/org/photonvision/photonlib-java/v2026.3.4/photonlib-java-v2026.3.4.jar"
-              ],
-              "srcjar_urls": [],
-              "canonical_id": "org.photonvision:photonlib-java:v2026.3.4",
-              "rule_name": "java_import",
-              "tags": [
-                "maven_coordinates=org.photonvision:photonlib-java:v2026.3.4"
-              ],
-              "artifact_sha256": "0555f4b34497001977687f98123f20fabca7c998a3fe2549e5e0297bb598e138"
-            }
-          },
-          "org_photonvision_photontargeting_java": {
-            "repoRuleId": "@@bazel_tools//tools/build_defs/repo:jvm.bzl%jvm_import_external",
-            "attributes": {
-              "generated_rule_name": "org_photonvision_photontargeting_java",
-              "artifact_urls": [
-                "https://maven.photonvision.org/repository/internal/org/photonvision/photontargeting-java/v2026.3.4/photontargeting-java-v2026.3.4.jar"
-              ],
-              "srcjar_urls": [],
-              "canonical_id": "org.photonvision:photontargeting-java:v2026.3.4",
-              "rule_name": "java_import",
-              "tags": [
-                "maven_coordinates=org.photonvision:photontargeting-java:v2026.3.4"
-              ],
-              "artifact_sha256": "449d6e5c076b4c4ceda856ce1c015c6962896d75f746d065001d079a079db920"
+              "build_file": "@@pybind11_bazel+//:pybind11-BUILD.bazel",
+              "strip_prefix": "pybind11-2.12.0",
+              "urls": [
+                "https://github.com/pybind/pybind11/archive/v2.12.0.zip"
+              ]
             }
           }
         },
         "recordedRepoMappingEntries": [
           [
-            "",
+            "pybind11_bazel+",
             "bazel_tools",
             "bazel_tools"
           ]
         ]
       }
     },
-    "@@bzlmodrio-allwpilib+//:maven_java_deps.bzl%setup_bzlmodrio_allwpilib_java_dependencies": {
+    "@@rules_apple+//apple:apple.bzl%provisioning_profile_repository_extension": {
       "general": {
-        "bzlTransitiveDigest": "L1DqY6q9ZluopProq3umzGLgAq+YyJCIZ+9Hvcs3q/A=",
-        "usagesDigest": "qkGx6LtcVjky5+dHB5C0H1AW6DZJ5hognI9LQNvlCxI=",
+        "bzlTransitiveDigest": "1iB2eTWEbKFmYWbNwIrIqDBmoZNB/WCnK13e0QG7qcw=",
+        "usagesDigest": "vsJl8Rw5NL+5Ag2wdUDoTeRF/5klkXO8545Iy7U1Q08=",
         "recordedFileInputs": {},
         "recordedDirentsInputs": {},
         "envVariables": {},
         "generatedRepoSpecs": {
-          "org_wpilib_annotations_java": {
-            "repoRuleId": "@@bazel_tools//tools/build_defs/repo:jvm.bzl%jvm_import_external",
+          "local_provisioning_profiles": {
+            "repoRuleId": "@@rules_apple+//apple/internal:local_provisioning_profiles.bzl%provisioning_profile_repository",
+            "attributes": {}
+          }
+        },
+        "recordedRepoMappingEntries": [
+          [
+            "apple_support+",
+            "bazel_skylib",
+            "bazel_skylib+"
+          ],
+          [
+            "bazel_tools",
+            "rules_cc",
+            "rules_cc+"
+          ],
+          [
+            "rules_apple+",
+            "bazel_skylib",
+            "bazel_skylib+"
+          ],
+          [
+            "rules_apple+",
+            "bazel_tools",
+            "bazel_tools"
+          ],
+          [
+            "rules_apple+",
+            "build_bazel_apple_support",
+            "apple_support+"
+          ],
+          [
+            "rules_apple+",
+            "build_bazel_rules_swift",
+            "rules_swift+"
+          ],
+          [
+            "rules_cc+",
+            "bazel_tools",
+            "bazel_tools"
+          ],
+          [
+            "rules_cc+",
+            "cc_compatibility_proxy",
+            "rules_cc++compatibility_proxy+cc_compatibility_proxy"
+          ],
+          [
+            "rules_cc+",
+            "rules_cc",
+            "rules_cc+"
+          ],
+          [
+            "rules_cc++compatibility_proxy+cc_compatibility_proxy",
+            "rules_cc",
+            "rules_cc+"
+          ],
+          [
+            "rules_swift+",
+            "bazel_skylib",
+            "bazel_skylib+"
+          ],
+          [
+            "rules_swift+",
+            "bazel_tools",
+            "bazel_tools"
+          ],
+          [
+            "rules_swift+",
+            "build_bazel_apple_support",
+            "apple_support+"
+          ],
+          [
+            "rules_swift+",
+            "build_bazel_rules_swift",
+            "rules_swift+"
+          ],
+          [
+            "rules_swift+",
+            "build_bazel_rules_swift_local_config",
+            "rules_swift++non_module_deps+build_bazel_rules_swift_local_config"
+          ]
+        ]
+      }
+    },
+    "@@rules_apple+//apple:extensions.bzl%non_module_deps": {
+      "general": {
+        "bzlTransitiveDigest": "ul8vHGy74hBD66XzLuB09UmLKPv7O6yFI8pwN7jMWdc=",
+        "usagesDigest": "M3VqFpeTCo4qmrNKGZw0dxBHvTYDrfV3cscGzlSAhQ4=",
+        "recordedFileInputs": {},
+        "recordedDirentsInputs": {},
+        "envVariables": {},
+        "generatedRepoSpecs": {
+          "xctestrunner": {
+            "repoRuleId": "@@bazel_tools//tools/build_defs/repo:http.bzl%http_archive",
             "attributes": {
-              "generated_rule_name": "org_wpilib_annotations_java",
-              "artifact_urls": [
-                "https://frcmaven.wpi.edu/release/org/wpilib/annotations-java/2026.1.1/annotations-java-2026.1.1.jar"
+              "urls": [
+                "https://github.com/google/xctestrunner/archive/b7698df3d435b6491b4b4c0f9fc7a63fbed5e3a6.tar.gz"
               ],
-              "srcjar_urls": [],
-              "canonical_id": "org.wpilib:annotations-java:2026.1.1",
-              "rule_name": "java_import",
-              "tags": [
-                "maven_coordinates=org.wpilib:annotations-java:2026.1.1"
-              ],
-              "artifact_sha256": "13d01339842c5813101b4a1a793f48d63d784f00d07b49901cf3785bc61a99dd"
-            }
-          },
-          "edu_wpi_first_wpiutil_wpiutil_java": {
-            "repoRuleId": "@@bazel_tools//tools/build_defs/repo:jvm.bzl%jvm_import_external",
-            "attributes": {
-              "generated_rule_name": "edu_wpi_first_wpiutil_wpiutil_java",
-              "artifact_urls": [
-                "https://frcmaven.wpi.edu/release/edu/wpi/first/wpiutil/wpiutil-java/2026.1.1/wpiutil-java-2026.1.1.jar"
-              ],
-              "srcjar_urls": [],
-              "canonical_id": "edu.wpi.first.wpiutil:wpiutil-java:2026.1.1",
-              "rule_name": "java_import",
-              "tags": [
-                "maven_coordinates=edu.wpi.first.wpiutil:wpiutil-java:2026.1.1"
-              ],
-              "artifact_sha256": "ee10345727b47729d72e9cb9ef50cf8838dcc01f5016341ec70ac8b03680f2a7"
-            }
-          },
-          "edu_wpi_first_wpinet_wpinet_java": {
-            "repoRuleId": "@@bazel_tools//tools/build_defs/repo:jvm.bzl%jvm_import_external",
-            "attributes": {
-              "generated_rule_name": "edu_wpi_first_wpinet_wpinet_java",
-              "artifact_urls": [
-                "https://frcmaven.wpi.edu/release/edu/wpi/first/wpinet/wpinet-java/2026.1.1/wpinet-java-2026.1.1.jar"
-              ],
-              "srcjar_urls": [],
-              "canonical_id": "edu.wpi.first.wpinet:wpinet-java:2026.1.1",
-              "rule_name": "java_import",
-              "tags": [
-                "maven_coordinates=edu.wpi.first.wpinet:wpinet-java:2026.1.1"
-              ],
-              "artifact_sha256": "b964ec7e9ad340c09ab8ba0d4d165fd538e7ea2dfea5c2efd64819703c059b09"
-            }
-          },
-          "edu_wpi_first_wpiunits_wpiunits_java": {
-            "repoRuleId": "@@bazel_tools//tools/build_defs/repo:jvm.bzl%jvm_import_external",
-            "attributes": {
-              "generated_rule_name": "edu_wpi_first_wpiunits_wpiunits_java",
-              "artifact_urls": [
-                "https://frcmaven.wpi.edu/release/edu/wpi/first/wpiunits/wpiunits-java/2026.1.1/wpiunits-java-2026.1.1.jar"
-              ],
-              "srcjar_urls": [],
-              "canonical_id": "edu.wpi.first.wpiunits:wpiunits-java:2026.1.1",
-              "rule_name": "java_import",
-              "tags": [
-                "maven_coordinates=edu.wpi.first.wpiunits:wpiunits-java:2026.1.1"
-              ],
-              "artifact_sha256": "d2c9009123efb52041a5a1508da0d2b4781a3ccd2eda31feccd00e5d7f0ff420"
-            }
-          },
-          "edu_wpi_first_wpimath_wpimath_java": {
-            "repoRuleId": "@@bazel_tools//tools/build_defs/repo:jvm.bzl%jvm_import_external",
-            "attributes": {
-              "generated_rule_name": "edu_wpi_first_wpimath_wpimath_java",
-              "artifact_urls": [
-                "https://frcmaven.wpi.edu/release/edu/wpi/first/wpimath/wpimath-java/2026.1.1/wpimath-java-2026.1.1.jar"
-              ],
-              "srcjar_urls": [],
-              "canonical_id": "edu.wpi.first.wpimath:wpimath-java:2026.1.1",
-              "rule_name": "java_import",
-              "tags": [
-                "maven_coordinates=edu.wpi.first.wpimath:wpimath-java:2026.1.1"
-              ],
-              "artifact_sha256": "da0004725fefa2526791c8147fbf1d2698c3f782e4af0fc69b998d1c1f4edc74"
-            }
-          },
-          "edu_wpi_first_apriltag_apriltag_java": {
-            "repoRuleId": "@@bazel_tools//tools/build_defs/repo:jvm.bzl%jvm_import_external",
-            "attributes": {
-              "generated_rule_name": "edu_wpi_first_apriltag_apriltag_java",
-              "artifact_urls": [
-                "https://frcmaven.wpi.edu/release/edu/wpi/first/apriltag/apriltag-java/2026.1.1/apriltag-java-2026.1.1.jar"
-              ],
-              "srcjar_urls": [],
-              "canonical_id": "edu.wpi.first.apriltag:apriltag-java:2026.1.1",
-              "rule_name": "java_import",
-              "tags": [
-                "maven_coordinates=edu.wpi.first.apriltag:apriltag-java:2026.1.1"
-              ],
-              "artifact_sha256": "05bd1b649c9713e3996c72e1b67d12d5e2451dfb134aa33e90dd89e450094bdc"
-            }
-          },
-          "edu_wpi_first_hal_hal_java": {
-            "repoRuleId": "@@bazel_tools//tools/build_defs/repo:jvm.bzl%jvm_import_external",
-            "attributes": {
-              "generated_rule_name": "edu_wpi_first_hal_hal_java",
-              "artifact_urls": [
-                "https://frcmaven.wpi.edu/release/edu/wpi/first/hal/hal-java/2026.1.1/hal-java-2026.1.1.jar"
-              ],
-              "srcjar_urls": [],
-              "canonical_id": "edu.wpi.first.hal:hal-java:2026.1.1",
-              "rule_name": "java_import",
-              "tags": [
-                "maven_coordinates=edu.wpi.first.hal:hal-java:2026.1.1"
-              ],
-              "artifact_sha256": "f7c54b6f3de4a80e3e466951bc8bba0ed5fe2c1dfce40e68f51c727e1ca07314"
-            }
-          },
-          "edu_wpi_first_ntcore_ntcore_java": {
-            "repoRuleId": "@@bazel_tools//tools/build_defs/repo:jvm.bzl%jvm_import_external",
-            "attributes": {
-              "generated_rule_name": "edu_wpi_first_ntcore_ntcore_java",
-              "artifact_urls": [
-                "https://frcmaven.wpi.edu/release/edu/wpi/first/ntcore/ntcore-java/2026.1.1/ntcore-java-2026.1.1.jar"
-              ],
-              "srcjar_urls": [],
-              "canonical_id": "edu.wpi.first.ntcore:ntcore-java:2026.1.1",
-              "rule_name": "java_import",
-              "tags": [
-                "maven_coordinates=edu.wpi.first.ntcore:ntcore-java:2026.1.1"
-              ],
-              "artifact_sha256": "7e89cb110175af94155e4e336b9d50beb8917bdc6a73013dc781fd957f223c1d"
-            }
-          },
-          "edu_wpi_first_epilogue_epilogue_runtime_java": {
-            "repoRuleId": "@@bazel_tools//tools/build_defs/repo:jvm.bzl%jvm_import_external",
-            "attributes": {
-              "generated_rule_name": "edu_wpi_first_epilogue_epilogue_runtime_java",
-              "artifact_urls": [
-                "https://frcmaven.wpi.edu/release/edu/wpi/first/epilogue/epilogue-runtime-java/2026.1.1/epilogue-runtime-java-2026.1.1.jar"
-              ],
-              "srcjar_urls": [],
-              "canonical_id": "edu.wpi.first.epilogue:epilogue-runtime-java:2026.1.1",
-              "rule_name": "java_import",
-              "tags": [
-                "maven_coordinates=edu.wpi.first.epilogue:epilogue-runtime-java:2026.1.1"
-              ],
-              "artifact_sha256": "b483f193973cc82fd98c1a508c7114c6a00c1e8c63c9201713a9f0eb18033830"
-            }
-          },
-          "edu_wpi_first_cscore_cscore_java": {
-            "repoRuleId": "@@bazel_tools//tools/build_defs/repo:jvm.bzl%jvm_import_external",
-            "attributes": {
-              "generated_rule_name": "edu_wpi_first_cscore_cscore_java",
-              "artifact_urls": [
-                "https://frcmaven.wpi.edu/release/edu/wpi/first/cscore/cscore-java/2026.1.1/cscore-java-2026.1.1.jar"
-              ],
-              "srcjar_urls": [],
-              "canonical_id": "edu.wpi.first.cscore:cscore-java:2026.1.1",
-              "rule_name": "java_import",
-              "tags": [
-                "maven_coordinates=edu.wpi.first.cscore:cscore-java:2026.1.1"
-              ],
-              "artifact_sha256": "058899de9c1c732604ab805ee7f61a0f40876b965af27c506246d2a66b9d1f66"
-            }
-          },
-          "edu_wpi_first_cameraserver_cameraserver_java": {
-            "repoRuleId": "@@bazel_tools//tools/build_defs/repo:jvm.bzl%jvm_import_external",
-            "attributes": {
-              "generated_rule_name": "edu_wpi_first_cameraserver_cameraserver_java",
-              "artifact_urls": [
-                "https://frcmaven.wpi.edu/release/edu/wpi/first/cameraserver/cameraserver-java/2026.1.1/cameraserver-java-2026.1.1.jar"
-              ],
-              "srcjar_urls": [],
-              "canonical_id": "edu.wpi.first.cameraserver:cameraserver-java:2026.1.1",
-              "rule_name": "java_import",
-              "tags": [
-                "maven_coordinates=edu.wpi.first.cameraserver:cameraserver-java:2026.1.1"
-              ],
-              "artifact_sha256": "92237edbb4119b1a109126b00dbd5091e6d8b15b3cfb1f0c76a606eacf959eaf"
-            }
-          },
-          "edu_wpi_first_wpilibj_wpilibj_java": {
-            "repoRuleId": "@@bazel_tools//tools/build_defs/repo:jvm.bzl%jvm_import_external",
-            "attributes": {
-              "generated_rule_name": "edu_wpi_first_wpilibj_wpilibj_java",
-              "artifact_urls": [
-                "https://frcmaven.wpi.edu/release/edu/wpi/first/wpilibj/wpilibj-java/2026.1.1/wpilibj-java-2026.1.1.jar"
-              ],
-              "srcjar_urls": [],
-              "canonical_id": "edu.wpi.first.wpilibj:wpilibj-java:2026.1.1",
-              "rule_name": "java_import",
-              "tags": [
-                "maven_coordinates=edu.wpi.first.wpilibj:wpilibj-java:2026.1.1"
-              ],
-              "artifact_sha256": "f5b6b64d9a18e22553e02c9c9cff74b289b8a2d3587547f298e69a0a22b5fc62"
-            }
-          },
-          "edu_wpi_first_wpilibnewcommands_wpilibnewcommands_java": {
-            "repoRuleId": "@@bazel_tools//tools/build_defs/repo:jvm.bzl%jvm_import_external",
-            "attributes": {
-              "generated_rule_name": "edu_wpi_first_wpilibnewcommands_wpilibnewcommands_java",
-              "artifact_urls": [
-                "https://frcmaven.wpi.edu/release/edu/wpi/first/wpilibNewCommands/wpilibNewCommands-java/2026.1.1/wpilibNewCommands-java-2026.1.1.jar"
-              ],
-              "srcjar_urls": [],
-              "canonical_id": "edu.wpi.first.wpilibNewCommands:wpilibNewCommands-java:2026.1.1",
-              "rule_name": "java_import",
-              "tags": [
-                "maven_coordinates=edu.wpi.first.wpilibNewCommands:wpilibNewCommands-java:2026.1.1"
-              ],
-              "artifact_sha256": "5f5ff5de1f1d703c26068ee9fbcca77cd8a8fc82e2bc540b295bc3cd9a22da3a"
-            }
-          },
-          "edu_wpi_first_epilogue_epilogue_processor_java": {
-            "repoRuleId": "@@bazel_tools//tools/build_defs/repo:jvm.bzl%jvm_import_external",
-            "attributes": {
-              "generated_rule_name": "edu_wpi_first_epilogue_epilogue_processor_java",
-              "artifact_urls": [
-                "https://frcmaven.wpi.edu/release/edu/wpi/first/epilogue/epilogue-processor-java/2026.1.1/epilogue-processor-java-2026.1.1.jar"
-              ],
-              "srcjar_urls": [],
-              "canonical_id": "edu.wpi.first.epilogue:epilogue-processor-java:2026.1.1",
-              "rule_name": "java_import",
-              "tags": [
-                "maven_coordinates=edu.wpi.first.epilogue:epilogue-processor-java:2026.1.1"
-              ],
-              "artifact_sha256": "85c48b5e0d63840ec3143a2ce509d2aba1f4bb331d843c83f77cbb039085c823"
-            }
-          },
-          "edu_wpi_first_fieldimages_fieldimages_java": {
-            "repoRuleId": "@@bazel_tools//tools/build_defs/repo:jvm.bzl%jvm_import_external",
-            "attributes": {
-              "generated_rule_name": "edu_wpi_first_fieldimages_fieldimages_java",
-              "artifact_urls": [
-                "https://frcmaven.wpi.edu/release/edu/wpi/first/fieldImages/fieldImages-java/2026.1.1/fieldImages-java-2026.1.1.jar"
-              ],
-              "srcjar_urls": [],
-              "canonical_id": "edu.wpi.first.fieldImages:fieldImages-java:2026.1.1",
-              "rule_name": "java_import",
-              "tags": [
-                "maven_coordinates=edu.wpi.first.fieldImages:fieldImages-java:2026.1.1"
-              ],
-              "artifact_sha256": "d14ca56d823ff8a91427e8f799238335f40dba7738747110d7fd3dd4b398342c"
-            }
-          },
-          "edu_wpi_first_shuffleboard_api": {
-            "repoRuleId": "@@bazel_tools//tools/build_defs/repo:jvm.bzl%jvm_import_external",
-            "attributes": {
-              "generated_rule_name": "edu_wpi_first_shuffleboard_api",
-              "artifact_urls": [
-                "https://frcmaven.wpi.edu/release/edu/wpi/first/shuffleboard/api/2026.1.1/api-2026.1.1.jar"
-              ],
-              "srcjar_urls": [],
-              "canonical_id": "edu.wpi.first.shuffleboard:api:2026.1.1",
-              "rule_name": "java_import",
-              "tags": [
-                "maven_coordinates=edu.wpi.first.shuffleboard:api:2026.1.1"
-              ],
-              "artifact_sha256": "d6d3d1db540d69e95b8674fc7ad52015cd2fd44d05574d63fddb15580454ab97"
+              "strip_prefix": "xctestrunner-b7698df3d435b6491b4b4c0f9fc7a63fbed5e3a6",
+              "sha256": "ae3a063c985a8633cb7eb566db21656f8db8eb9a0edb8c182312c7f0db53730d"
             }
           }
         },
         "recordedRepoMappingEntries": [
           [
-            "bzlmodrio-allwpilib+",
+            "rules_apple+",
             "bazel_tools",
             "bazel_tools"
           ]
@@ -618,6 +444,165 @@
             "rules_python+",
             "platforms",
             "platforms"
+          ]
+        ]
+      }
+    },
+    "@@rules_swift+//swift:extensions.bzl%non_module_deps": {
+      "general": {
+        "bzlTransitiveDigest": "TdyDy4TBpjOHwrF4hSiQwGdsTAvssvyD6vUJBx+7nt4=",
+        "usagesDigest": "mhACFnrdMv9Wi0Mt67bxocJqviRkDSV+Ee5Mqdj5akA=",
+        "recordedFileInputs": {},
+        "recordedDirentsInputs": {},
+        "envVariables": {},
+        "generatedRepoSpecs": {
+          "com_github_apple_swift_protobuf": {
+            "repoRuleId": "@@bazel_tools//tools/build_defs/repo:http.bzl%http_archive",
+            "attributes": {
+              "urls": [
+                "https://github.com/apple/swift-protobuf/archive/1.20.2.tar.gz"
+              ],
+              "sha256": "3fb50bd4d293337f202d917b6ada22f9548a0a0aed9d9a4d791e6fbd8a246ebb",
+              "strip_prefix": "swift-protobuf-1.20.2/",
+              "build_file": "@@rules_swift+//third_party:com_github_apple_swift_protobuf/BUILD.overlay"
+            }
+          },
+          "com_github_grpc_grpc_swift": {
+            "repoRuleId": "@@bazel_tools//tools/build_defs/repo:http.bzl%http_archive",
+            "attributes": {
+              "urls": [
+                "https://github.com/grpc/grpc-swift/archive/1.16.0.tar.gz"
+              ],
+              "sha256": "58b60431d0064969f9679411264b82e40a217ae6bd34e17096d92cc4e47556a5",
+              "strip_prefix": "grpc-swift-1.16.0/",
+              "build_file": "@@rules_swift+//third_party:com_github_grpc_grpc_swift/BUILD.overlay"
+            }
+          },
+          "com_github_apple_swift_docc_symbolkit": {
+            "repoRuleId": "@@bazel_tools//tools/build_defs/repo:http.bzl%http_archive",
+            "attributes": {
+              "urls": [
+                "https://github.com/apple/swift-docc-symbolkit/archive/refs/tags/swift-5.10-RELEASE.tar.gz"
+              ],
+              "sha256": "de1d4b6940468ddb53b89df7aa1a81323b9712775b0e33e8254fa0f6f7469a97",
+              "strip_prefix": "swift-docc-symbolkit-swift-5.10-RELEASE",
+              "build_file": "@@rules_swift+//third_party:com_github_apple_swift_docc_symbolkit/BUILD.overlay"
+            }
+          },
+          "com_github_apple_swift_nio": {
+            "repoRuleId": "@@bazel_tools//tools/build_defs/repo:http.bzl%http_archive",
+            "attributes": {
+              "urls": [
+                "https://github.com/apple/swift-nio/archive/2.42.0.tar.gz"
+              ],
+              "sha256": "e3304bc3fb53aea74a3e54bd005ede11f6dc357117d9b1db642d03aea87194a0",
+              "strip_prefix": "swift-nio-2.42.0/",
+              "build_file": "@@rules_swift+//third_party:com_github_apple_swift_nio/BUILD.overlay"
+            }
+          },
+          "com_github_apple_swift_nio_http2": {
+            "repoRuleId": "@@bazel_tools//tools/build_defs/repo:http.bzl%http_archive",
+            "attributes": {
+              "urls": [
+                "https://github.com/apple/swift-nio-http2/archive/1.26.0.tar.gz"
+              ],
+              "sha256": "f0edfc9d6a7be1d587e5b403f2d04264bdfae59aac1d74f7d974a9022c6d2b25",
+              "strip_prefix": "swift-nio-http2-1.26.0/",
+              "build_file": "@@rules_swift+//third_party:com_github_apple_swift_nio_http2/BUILD.overlay"
+            }
+          },
+          "com_github_apple_swift_nio_transport_services": {
+            "repoRuleId": "@@bazel_tools//tools/build_defs/repo:http.bzl%http_archive",
+            "attributes": {
+              "urls": [
+                "https://github.com/apple/swift-nio-transport-services/archive/1.15.0.tar.gz"
+              ],
+              "sha256": "f3498dafa633751a52b9b7f741f7ac30c42bcbeb3b9edca6d447e0da8e693262",
+              "strip_prefix": "swift-nio-transport-services-1.15.0/",
+              "build_file": "@@rules_swift+//third_party:com_github_apple_swift_nio_transport_services/BUILD.overlay"
+            }
+          },
+          "com_github_apple_swift_nio_extras": {
+            "repoRuleId": "@@bazel_tools//tools/build_defs/repo:http.bzl%http_archive",
+            "attributes": {
+              "urls": [
+                "https://github.com/apple/swift-nio-extras/archive/1.4.0.tar.gz"
+              ],
+              "sha256": "4684b52951d9d9937bb3e8ccd6b5daedd777021ef2519ea2f18c4c922843b52b",
+              "strip_prefix": "swift-nio-extras-1.4.0/",
+              "build_file": "@@rules_swift+//third_party:com_github_apple_swift_nio_extras/BUILD.overlay"
+            }
+          },
+          "com_github_apple_swift_log": {
+            "repoRuleId": "@@bazel_tools//tools/build_defs/repo:http.bzl%http_archive",
+            "attributes": {
+              "urls": [
+                "https://github.com/apple/swift-log/archive/1.4.4.tar.gz"
+              ],
+              "sha256": "48fe66426c784c0c20031f15dc17faf9f4c9037c192bfac2f643f65cb2321ba0",
+              "strip_prefix": "swift-log-1.4.4/",
+              "build_file": "@@rules_swift+//third_party:com_github_apple_swift_log/BUILD.overlay"
+            }
+          },
+          "com_github_apple_swift_nio_ssl": {
+            "repoRuleId": "@@bazel_tools//tools/build_defs/repo:http.bzl%http_archive",
+            "attributes": {
+              "urls": [
+                "https://github.com/apple/swift-nio-ssl/archive/2.23.0.tar.gz"
+              ],
+              "sha256": "4787c63f61dd04d99e498adc3d1a628193387e41efddf8de19b8db04544d016d",
+              "strip_prefix": "swift-nio-ssl-2.23.0/",
+              "build_file": "@@rules_swift+//third_party:com_github_apple_swift_nio_ssl/BUILD.overlay"
+            }
+          },
+          "com_github_apple_swift_collections": {
+            "repoRuleId": "@@bazel_tools//tools/build_defs/repo:http.bzl%http_archive",
+            "attributes": {
+              "urls": [
+                "https://github.com/apple/swift-collections/archive/1.0.4.tar.gz"
+              ],
+              "sha256": "d9e4c8a91c60fb9c92a04caccbb10ded42f4cb47b26a212bc6b39cc390a4b096",
+              "strip_prefix": "swift-collections-1.0.4/",
+              "build_file": "@@rules_swift+//third_party:com_github_apple_swift_collections/BUILD.overlay"
+            }
+          },
+          "com_github_apple_swift_atomics": {
+            "repoRuleId": "@@bazel_tools//tools/build_defs/repo:http.bzl%http_archive",
+            "attributes": {
+              "urls": [
+                "https://github.com/apple/swift-atomics/archive/1.1.0.tar.gz"
+              ],
+              "sha256": "1bee7f469f7e8dc49f11cfa4da07182fbc79eab000ec2c17bfdce468c5d276fb",
+              "strip_prefix": "swift-atomics-1.1.0/",
+              "build_file": "@@rules_swift+//third_party:com_github_apple_swift_atomics/BUILD.overlay"
+            }
+          },
+          "build_bazel_rules_swift_index_import": {
+            "repoRuleId": "@@bazel_tools//tools/build_defs/repo:http.bzl%http_archive",
+            "attributes": {
+              "build_file": "@@rules_swift+//third_party:build_bazel_rules_swift_index_import/BUILD.overlay",
+              "canonical_id": "index-import-5.8",
+              "urls": [
+                "https://github.com/MobileNativeFoundation/index-import/releases/download/5.8.0.1/index-import.tar.gz"
+              ],
+              "sha256": "28c1ffa39d99e74ed70623899b207b41f79214c498c603915aef55972a851a15"
+            }
+          },
+          "build_bazel_rules_swift_local_config": {
+            "repoRuleId": "@@rules_swift+//swift/internal:swift_autoconfiguration.bzl%swift_autoconfiguration",
+            "attributes": {}
+          }
+        },
+        "recordedRepoMappingEntries": [
+          [
+            "rules_swift+",
+            "bazel_tools",
+            "bazel_tools"
+          ],
+          [
+            "rules_swift+",
+            "build_bazel_rules_swift",
+            "rules_swift+"
           ]
         ]
       }
