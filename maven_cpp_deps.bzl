@@ -128,6 +128,10 @@ def __setup_bzlmodrio_photonlib_cpp_dependencies(mctx):
         ],
     )
 
+    return mctx.extension_metadata(
+        reproducible = True,
+    )
+
 deps = module_extension(
     __setup_bzlmodrio_photonlib_cpp_dependencies,
 )

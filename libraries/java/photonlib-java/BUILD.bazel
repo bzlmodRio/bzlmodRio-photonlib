@@ -6,9 +6,10 @@ java_import(
     visibility = ["//visibility:public"],
     deps = [
         "@bzlmodrio-allwpilib//libraries/java/apriltag",
+        "@bzlmodrio-allwpilib//libraries/java/cameraserver",
+        "@bzlmodrio-allwpilib//libraries/java/fields",
         "@bzlmodrio-allwpilib//libraries/java/ntcore",
         "@bzlmodrio-allwpilib//libraries/java/wpilibj",
-        "@bzlmodrio-photonlib//libraries/cpp/photonlib-cpp:jni",
         "@bzlmodrio-photonlib//libraries/java/photontargeting-java",
     ],
 )

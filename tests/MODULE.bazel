@@ -11,16 +11,8 @@ bazel_dep(name = "rules_python", version = "1.7.0")
 bazel_dep(name = "rules_jvm_external", version = "6.8")
 bazel_dep(name = "rules_bazelrio", version = "0.0.14")
 bazel_dep(name = "wpilib_toolchains", version = "2027-1.bcr1")
-bazel_dep(name = "bzlmodrio-allwpilib", version = "2027.0.0-alpha-8")
-bazel_dep(name = "bzlmodrio-opencv", version = "2027.4.13.0-3.bcr1")
-archive_override(
-    module_name = "bzlmodrio-opencv",
-    integrity = "sha256-WPeLraGmt9Fv8tYXvyzxDAGTZ1BW5qb6g95bXIk6otw=",
-    patch_strip = 1,
-    patches = ["//:opencv.patch"],
-    urls = ["https://github.com/wpilibsuite/bzlmodRio-opencv/releases/download/2027.4.13.0-3.bcr1/bzlmodRio-opencv-2027.4.13.0-3.bcr1.tar.gz"],
-)
-
+bazel_dep(name = "bzlmodrio-allwpilib", version = "2027.0.0-alpha-8.bcr1")
+bazel_dep(name = "bzlmodrio-opencv", version = "2027.4.13.0-4")
 bazel_dep(name = "rules_pmd", version = "7.2.0.bcr1")
 bazel_dep(name = "rules_checkstyle", version = "10.12.2.bcr1")
 bazel_dep(name = "rules_wpiformat", version = "2026.57")
@@ -30,14 +22,14 @@ bazel_dep(name = "rules_spotless", version = "2.40.0.bcr1")
 maven = use_extension("@rules_jvm_external//:extensions.bzl", "maven")
 maven.install(
     artifacts = [
-        "org.junit.jupiter:junit-jupiter-api:5.10.1",
-        "org.junit.jupiter:junit-jupiter-params:5.10.1",
-        "org.junit.jupiter:junit-jupiter-engine:5.10.1",
-        "org.junit.platform:junit-platform-commons:1.6.1",
-        "org.junit.platform:junit-platform-console:1.6.1",
-        "org.junit.platform:junit-platform-engine:1.6.1",
-        "org.junit.platform:junit-platform-launcher:1.6.1",
-        "org.junit.platform:junit-platform-suite-api:1.6.1",
+        "org.junit.jupiter:junit-jupiter-api:5.13.4",
+        "org.junit.jupiter:junit-jupiter-params:5.13.4",
+        "org.junit.jupiter:junit-jupiter-engine:5.13.4",
+        "org.junit.platform:junit-platform-commons:1.13.4",
+        "org.junit.platform:junit-platform-console:1.13.4",
+        "org.junit.platform:junit-platform-engine:1.13.4",
+        "org.junit.platform:junit-platform-launcher:1.13.4",
+        "org.junit.platform:junit-platform-suite-api:1.13.4",
     ],
     repositories = [
         "https://repo1.maven.org/maven2",

@@ -9,8 +9,8 @@ def get_photonlib_dependencies(
     use_local_allwpilib=False,
     use_local_opencv=False,
     use_local_ni=True,
-    allwpilib_version_override="2027.0.0-alpha-8",
-    opencv_version_override="2027.4.13.0-3",
+    allwpilib_version_override="2027.0.0-alpha-8.bcr1",
+    opencv_version_override="2027.4.13.0-4",
 ):
     SCRIPT_DIR = os.path.dirname(os.path.realpath(__file__))
 
@@ -69,14 +69,22 @@ def get_photonlib_dependencies(
         "photontargeting-cpp",
         deps=[
             "photontargeting-cpp",
-            "wpilibc-cpp",
             "apriltag-cpp",
             "cscore-cpp",
             "fields-cpp",
+            "ntcore-cpp",
         ],
-        platform_deps={},
+        platform_deps={
+            "@wpilib_toolchains//constraints/is_systemcore:systemcore": [
+                "mrclib-cpp",
+            ],
+            "//conditions:default": [],
+        },
         jni_deps={
-            # TODO
+            "//conditions:default": [
+                "photontargeting-cpp",
+                "cscore-cpp",
+            ],
         },
     )
 
@@ -93,18 +101,22 @@ def get_photonlib_dependencies(
             "drivers-cpp",
         ],
         platform_deps={},
-        jni_deps={
-            "//conditions:default": [
-                "photontargeting-cpp",
-            ]
-        },
     )
 
     group.add_java_meta_dependency(
         "photontargeting-java",
         group_id=f"org.photonvision",
         deps=[
-            "wpilibj-java",
+            "apriltag-java",
+            "cscore-java",
+            "datalog-java",
+            "fields-java",
+            "hal-java",
+            "ntcore-java",
+            "wpimath-java",
+            "wpinet-java",
+            "wpiutil-java",
+            "photontargeting-cpp",
         ],
     )
 
@@ -112,11 +124,12 @@ def get_photonlib_dependencies(
         "photonlib-java",
         group_id=f"org.photonvision",
         deps=[
-            "wpilibj-java",
-            "ntcore-java",
             "apriltag-java",
+            "cameraserver-java",
+            "fields-java",
+            "ntcore-java",
+            "wpilibj-java",
             "photontargeting-java",
-            "photonlib-cpp",
         ],
     )
 
