@@ -10,8 +10,8 @@ bazel_dep(name = "rules_java", version = "8.16.1")
 bazel_dep(name = "wpilib_toolchains", version = "2027-1.bcr1")
 
 # bazel_dep(name = "rules_bzlmodrio_jdk", version = "17.0.12-7.bcr1")
-bazel_dep(name = "bzlmodrio-allwpilib", version = "2027.0.0-alpha-8")
-bazel_dep(name = "bzlmodrio-opencv", version = "2027.4.13.0-3")
+bazel_dep(name = "bzlmodrio-allwpilib", version = "2027.0.0-alpha-8.bcr1")
+bazel_dep(name = "bzlmodrio-opencv", version = "2027.4.13.0-4")
 
 deps = use_extension("//:maven_cpp_deps.bzl", "deps")
 use_repo(

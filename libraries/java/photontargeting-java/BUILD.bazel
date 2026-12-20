@@ -5,6 +5,15 @@ java_import(
     jars = ["@org_photonvision_photontargeting_java//jar:file"],
     visibility = ["//visibility:public"],
     deps = [
-        "@bzlmodrio-allwpilib//libraries/java/wpilibj",
+        "@bzlmodrio-allwpilib//libraries/java/apriltag",
+        "@bzlmodrio-allwpilib//libraries/java/cscore",
+        "@bzlmodrio-allwpilib//libraries/java/datalog",
+        "@bzlmodrio-allwpilib//libraries/java/fields",
+        "@bzlmodrio-allwpilib//libraries/java/hal",
+        "@bzlmodrio-allwpilib//libraries/java/ntcore",
+        "@bzlmodrio-allwpilib//libraries/java/wpimath",
+        "@bzlmodrio-allwpilib//libraries/java/wpinet",
+        "@bzlmodrio-allwpilib//libraries/java/wpiutil",
+        "@bzlmodrio-photonlib//libraries/cpp/photontargeting-cpp:jni",
     ],
 )

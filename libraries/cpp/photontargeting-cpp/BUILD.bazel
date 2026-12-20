@@ -14,7 +14,26 @@ cc_library(
         "@bzlmodrio-allwpilib//libraries/cpp/apriltag:shared",
         "@bzlmodrio-allwpilib//libraries/cpp/cscore:shared",
         "@bzlmodrio-allwpilib//libraries/cpp/fields:shared",
-        "@bzlmodrio-allwpilib//libraries/cpp/wpilibc:shared",
+        "@bzlmodrio-allwpilib//libraries/cpp/ntcore:shared",
         "@bzlmodrio-photonlib//private/cpp/photontargeting-cpp:shared",
-    ],
+    ] +
+    # Binaries
+    select({
+        "@wpilib_toolchains//constraints/is_systemcore:systemcore": [
+            "@bzlmodrio-allwpilib//libraries/cpp/mrclib:shared",
+        ],
+        "//conditions:default": [
+        ],
+    }),
+)
+
+cc_library(
+    name = "jni",
+    visibility = ["//visibility:public"],
+    deps = select({
+        "//conditions:default": [
+            ":shared",
+            "@bzlmodrio-allwpilib//libraries/cpp/cscore:jni",
+        ],
+    }),
 )
