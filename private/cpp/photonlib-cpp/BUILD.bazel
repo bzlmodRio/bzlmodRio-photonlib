@@ -9,6 +9,7 @@ alias(
 cc_library(
     name = "shared_interface",
     srcs = select({
+        "@wpilib_toolchains//conditions:windows_arm64": ["@bazelrio_org_photonvision_photonlib-cpp_windowsarm64//:shared_interface"],
         "@wpilib_toolchains//conditions:windows_x86_64": ["@bazelrio_org_photonvision_photonlib-cpp_windowsx86-64//:shared_interface"],
     }),
     linkstatic = True,
@@ -26,6 +27,7 @@ filegroup(
     srcs = select({
         "@wpilib_toolchains//conditions:linux_x86_64": ["@bazelrio_org_photonvision_photonlib-cpp_linuxx86-64//:shared"],
         "@wpilib_toolchains//conditions:osx": ["@bazelrio_org_photonvision_photonlib-cpp_osxuniversal//:shared"],
+        "@wpilib_toolchains//conditions:windows_arm64": ["@bazelrio_org_photonvision_photonlib-cpp_windowsarm64//:shared"],
         "@wpilib_toolchains//conditions:windows_x86_64": ["@bazelrio_org_photonvision_photonlib-cpp_windowsx86-64//:shared"],
         "@wpilib_toolchains//constraints/is_systemcore:systemcore": ["@bazelrio_org_photonvision_photonlib-cpp_linuxsystemcore//:shared"],
         "//conditions:default": [],
