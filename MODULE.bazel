@@ -1,6 +1,6 @@
 module(
     name = "bzlmodrio-photonlib",
-    version = "v2027.0.0-alpha-2-90-g36248706",
+    version = "v2027.0.0-beta-1",
 )
 
 bazel_dep(name = "buildifier_prebuilt", version = "8.5.1.2")
@@ -10,7 +10,7 @@ bazel_dep(name = "rules_java", version = "8.16.1")
 bazel_dep(name = "wpilib_toolchains", version = "2027-1.bcr1")
 
 # bazel_dep(name = "rules_bzlmodrio_jdk", version = "17.0.12-7.bcr1")
-bazel_dep(name = "bzlmodrio-allwpilib", version = "2027.0.0-alpha-8.bcr1")
+bazel_dep(name = "bzlmodrio-allwpilib", version = "2027.1-1.0-beta")
 bazel_dep(name = "bzlmodrio-opencv", version = "2027.4.13.0-4")
 
 deps = use_extension("//:maven_cpp_deps.bzl", "deps")
@@ -20,11 +20,13 @@ use_repo(
     "bazelrio_org_photonvision_photonlib-cpp_linuxsystemcore",
     "bazelrio_org_photonvision_photonlib-cpp_linuxx86-64",
     "bazelrio_org_photonvision_photonlib-cpp_osxuniversal",
+    "bazelrio_org_photonvision_photonlib-cpp_windowsarm64",
     "bazelrio_org_photonvision_photonlib-cpp_windowsx86-64",
     "bazelrio_org_photonvision_photontargeting-cpp_headers",
     "bazelrio_org_photonvision_photontargeting-cpp_linuxsystemcore",
     "bazelrio_org_photonvision_photontargeting-cpp_linuxx86-64",
     "bazelrio_org_photonvision_photontargeting-cpp_osxuniversal",
+    "bazelrio_org_photonvision_photontargeting-cpp_windowsarm64",
     "bazelrio_org_photonvision_photontargeting-cpp_windowsx86-64",
 )
 
