@@ -32,7 +32,7 @@ cc_library(
     visibility = ["//visibility:public"],
     deps = select({
         "//conditions:default": [
-            "//private/cpp/photontargeting-cpp:shared",
+            ":shared",
             "@bzlmodrio-allwpilib//libraries/cpp/cscore:jni",
         ],
     }),
